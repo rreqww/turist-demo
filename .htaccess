@@ -1,0 +1,41 @@
+# Redirect indexed URLs from the previous Bitrix site to the current pages.
+# Keep specific pages before their section URLs.
+
+RedirectMatch 301 "^/rooms/delyuks-1-dvuspalnaya-krovat/?$" "https://tourist37.ru/detail.html?kind=rooms&id=deluxe-sofa"
+RedirectMatch 301 "^/rooms/lyuks/?$" "https://tourist37.ru/detail.html?kind=rooms&id=superior"
+RedirectMatch 301 "^/rooms/biznes-1-dvuspalnaya-krovat/?$" "https://tourist37.ru/detail.html?kind=rooms&id=business-double"
+RedirectMatch 301 "^/rooms/biznes-2-odnospalnye-krovati/?$" "https://tourist37.ru/detail.html?kind=rooms&id=business"
+RedirectMatch 301 "^/rooms/standart-uluchshennyy-1-dvuspalnaya-krovat/?$" "https://tourist37.ru/detail.html?kind=rooms&id=standard-plus"
+RedirectMatch 301 "^/rooms/standart-1-dvuspalnaya-krovat/?$" "https://tourist37.ru/detail.html?kind=rooms&id=standard"
+RedirectMatch 301 "^/rooms/standart-2-odnospalnye-krovati/?$" "https://tourist37.ru/detail.html?kind=rooms&id=standard"
+
+RedirectMatch 301 "^/restaurants/restoran-turist/?$" "https://tourist37.ru/detail.html?kind=restaurant&id=restaurant"
+RedirectMatch 301 "^/restaurants/banketnyy-zal-palekh/?$" "https://tourist37.ru/detail.html?kind=restaurant&id=palekh"
+RedirectMatch 301 "^/restaurants/bolshoy-zal/?$" "https://tourist37.ru/detail.html?kind=restaurant&id=transformer"
+RedirectMatch 301 "^/restaurants/lobbi-bar/?$" "https://tourist37.ru/#restaurant"
+
+RedirectMatch 301 "^/conference/bolshoy-konferents-zal/?$" "https://tourist37.ru/detail.html?kind=conference&id=large"
+RedirectMatch 301 "^/conference/malyy-konferents-zal/?$" "https://tourist37.ru/detail.html?kind=conference&id=small"
+
+RedirectMatch 301 "^/offers/dlya-turisticheskikh-grupp/?$" "https://tourist37.ru/detail.html?kind=offers&id=groups"
+RedirectMatch 301 "^/offers/dlitelnoe-prozhivanie/?$" "https://tourist37.ru/detail.html?kind=offers&id=long-stay"
+RedirectMatch 301 "^/offers/svadebnyy-sezon-v-turiste/?$" "https://tourist37.ru/detail.html?kind=offers&id=wedding"
+RedirectMatch 301 "^/offers/spetsialnye-tseny-dlya-grupp-ot-10-chelovek/?$" "https://tourist37.ru/detail.html?kind=offers&id=group-rates"
+RedirectMatch 301 "^/offers/pitanie-dlya-gidov-i-voditeley-besplatno/?$" "https://tourist37.ru/detail.html?kind=offers&id=guides"
+
+RedirectMatch 301 "^/services/konferents-zaly/?$" "https://tourist37.ru/#conference"
+RedirectMatch 301 "^/rooms/?$" "https://tourist37.ru/#rooms-new"
+RedirectMatch 301 "^/restaurants/?$" "https://tourist37.ru/#restaurant"
+RedirectMatch 301 "^/conference/?$" "https://tourist37.ru/#conference"
+RedirectMatch 301 "^/offers/?$" "https://tourist37.ru/#offers"
+RedirectMatch 301 "^/contacts/?$" "https://tourist37.ru/#contacts"
+RedirectMatch 301 "^/legal-information/?$" "https://tourist37.ru/legal.html"
+
+RedirectMatch 301 "^/en/rooms/?$" "https://tourist37.ru/?lang=en#rooms-new"
+RedirectMatch 301 "^/en/restaurants/?$" "https://tourist37.ru/?lang=en#restaurant"
+RedirectMatch 301 "^/en/conference/?$" "https://tourist37.ru/?lang=en#conference"
+RedirectMatch 301 "^/en/offers/?$" "https://tourist37.ru/?lang=en#offers"
+RedirectMatch 301 "^/en/contacts/?$" "https://tourist37.ru/?lang=en#contacts"
+RedirectMatch 301 "^/en/?$" "https://tourist37.ru/?lang=en"
+
+
